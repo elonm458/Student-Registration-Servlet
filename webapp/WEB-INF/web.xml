@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student App</title>
+</head>
+<body>
+
+<h1>Student Registration System</h1>
+<a href="register.html">Register Student</a>
+
+</body>
+</html>
